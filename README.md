@@ -1,18 +1,140 @@
-# 💫 About Me:
-# 👋 Hi, I'm Trupti Sarangkar<br><br>## 📊 MIS Executive | Data Analyst | Power BI | Excel | Dashboard Development | MIS Reporting<br><br>🌏 **Open to Opportunities:** India 🇮🇳 | Remote 🌐<br><br># 💫 About Me<br><br>I am an aspiring **Data Analyst & MIS Executive** with hands-on experience in business reporting, dashboard creation, and data analysis using Excel and Power BI.<br><br>I specialize in building interactive dashboards, automated MIS reports, and data-driven insights that help businesses make smarter and faster decisions.<br><br>## 💡 What I Do<br><br>- 📈 Sales performance monitoring & growth tracking<br>- 📦 Inventory tracking and operational reporting<br>- 👥 HR analytics & employee data reporting<br>- 💰 Business KPI monitoring and performance analysis<br>- ⚡ Reporting efficiency through dashboard automation<br>- 📊 Decision-making using interactive dashboards & visual reports<br><br>## 🎯 Key Highlights<br><br>- ✅ Built interactive Excel & Power BI dashboards for business reporting<br>- ✅ Automated MIS reports using advanced Excel formulas and reporting techniques<br>- ✅ Created Coffee Shop Sales Dashboard to analyze revenue and product performance<br>- ✅ Developed HR Analytics Dashboard for employee attrition and workforce insights<br>- ✅ Worked with Pivot Tables, Charts, KPI Cards, Slicers & Conditional Formatting<br>- ✅ Improved reporting accuracy and reduced manual reporting efforts<br><br># 🚀 Featured Projects<br><br>## 📊 Coffee Shop Sales Dashboard (Excel)<br><br>- Built an interactive dashboard to analyze sales trends and customer behavior<br>- Created KPI cards for Total Sales, Orders & Product Performance<br>- Used Pivot Tables, Charts, Slicers & Conditional Formatting<br><br>**Tools Used:** Advanced Excel · Pivot Tables · Charts · Dashboard Design<br><br>---<br><br>## 👥 HR Analytics Dashboard (Power BI)<br><br>- Created HR dashboard for employee attrition and workforce analysis<br>- Designed interactive visuals and KPI reports for management insights<br>- Performed department-wise employee analysis and reporting<br><br>**Tools Used:** Power BI · DAX · Power Query · Data Visualization<br><br>---<br><br>## 📈 Sales MIS Dashboard<br><br>- Built dynamic MIS reports for sales and performance tracking<br>- Automated reports using formulas and lookup functions<br>- Helped identify top-performing products and regions<br><br>**Tools Used:** Excel · XLOOKUP · SUMIFS · Pivot Tables<br><br># 🛠 Skills<br><br>## 📊 Data Visualization & BI Tools<br><br>- Power BI<br>- Dashboard Development<br>- KPI Reporting<br>- Interactive Reports<br><br>## 📁 Excel & MIS Reporting<br><br>- Advanced Excel<br>- Pivot Tables & Charts<br>- XLOOKUP / VLOOKUP<br>- SUMIFS / IF / INDEX-MATCH<br>- Conditional Formatting<br>- Data Cleaning & Automation<br><br>## 📈 Data Analysis<br><br>- Sales & Profit Analysis<br>- KPI Tracking<br>- Trend Analysis<br>- Performance Monitoring<br><br>## 💻 Technical Skills<br><br>- Basic SQL<br>- Power Query<br>- Data Visualization<br><br># 🧰 Tools & Technologies<br><br>`Excel` `Power BI` `SQL` `Power Query` `Dashboard Design` `MIS Reporting`<br><br># 🎯 Career Objective<br><br>Seeking opportunities as an **MIS Executive | Data Analyst | Reporting Analyst** where I can apply my analytical skills and dashboard development experience to support business growth through data-driven insights.<br><br># 🌏 Open To<br><br>🇮🇳 India | 🌐 Remote Opportunities<br><br># 📫 Contact Me<br><br><table><br><tr><br><td>👤</td><br><td><b>Trupti Sarangkar</b></td><br></tr><br><br><tr><br><td>📧</td><br><td><br><a href="mailto:truptisarangkar3783@gmail.com"><br>truptisarangkar3783@gmail.com<br></a><br></td><br></tr><br><br><tr><br><td>💼</td><br><td><br><a href="https://www.linkedin.com/in/trupti-sarangkar-a5315436a/"><br>LinkedIn<br></a><br></td><br></tr><br><br><tr><br><td>🐙</td><br><td><br><a href="https://github.com/truptisarangkar"><br>GitHub<br></a><br></td><br></tr><br></table><br><br>⭐ If you find my work useful, feel free to connect on LinkedIn!
+# 👋 Hi, I'm Trupti Sarangkar
 
+## 📊 MIS Executive | Data Analyst | Power BI | Excel | Dashboard Development | MIS Reporting
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/trupti-sarangkar-a5315436a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:truptisarangkar3783@gmail.com) 
+🌏 **Open to Opportunities:** India 🇮🇳 | Remote 🌐
 
-# 💻 Tech Stack:
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Metero JS](https://img.shields.io/badge/meteorjs-%23d74c4c.svg?style=for-the-badge&logo=meteor&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=truptisarangkar&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=truptisarangkar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=truptisarangkar&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+# 💫 About Me
+
+I am an aspiring **Data Analyst & MIS Executive** with hands-on experience in business reporting, dashboard creation, and data analysis using Excel and Power BI.
+
+I specialize in building interactive dashboards, automated MIS reports, and data-driven insights that help businesses make smarter and faster decisions.
+
+## 💡 What I Do
+
+- 📈 Sales performance monitoring & growth tracking
+- 📦 Inventory tracking and operational reporting
+- 👥 HR analytics & employee data reporting
+- 💰 Business KPI monitoring and performance analysis
+- ⚡ Reporting efficiency through dashboard automation
+- 📊 Decision-making using interactive dashboards & visual reports
+
+## 🎯 Key Highlights
+
+- ✅ Built interactive Excel & Power BI dashboards for business reporting
+- ✅ Automated MIS reports using advanced Excel formulas and reporting techniques
+- ✅ Created Coffee Shop Sales Dashboard to analyze revenue and product performance
+- ✅ Developed HR Analytics Dashboard for employee attrition and workforce insights
+- ✅ Worked with Pivot Tables, Charts, KPI Cards, Slicers & Conditional Formatting
+- ✅ Improved reporting accuracy and reduced manual reporting efforts
+
+# 🚀 Featured Projects
+
+## 📊 Coffee Shop Sales Dashboard (Excel)
+
+- Built an interactive dashboard to analyze sales trends and customer behavior
+- Created KPI cards for Total Sales, Orders & Product Performance
+- Used Pivot Tables, Charts, Slicers & Conditional Formatting
+
+**Tools Used:** Advanced Excel · Pivot Tables · Charts · Dashboard Design
 
 ---
-[![](https://komarev.com/ghpvc/?username=truptisarangkar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👥 HR Analytics Dashboard (Power BI)
+
+- Created HR dashboard for employee attrition and workforce analysis
+- Designed interactive visuals and KPI reports for management insights
+- Performed department-wise employee analysis and reporting
+
+**Tools Used:** Power BI · DAX · Power Query · Data Visualization
+
+---
+
+## 📈 Sales MIS Dashboard
+
+- Built dynamic MIS reports for sales and performance tracking
+- Automated reports using formulas and lookup functions
+- Helped identify top-performing products and regions
+
+**Tools Used:** Excel · XLOOKUP · SUMIFS · Pivot Tables
+
+# 🛠 Skills
+
+## 📊 Data Visualization & BI Tools
+
+- Power BI
+- Dashboard Development
+- KPI Reporting
+- Interactive Reports
+
+## 📁 Excel & MIS Reporting
+
+- Advanced Excel
+- Pivot Tables & Charts
+- XLOOKUP / VLOOKUP
+- SUMIFS / IF / INDEX-MATCH
+- Conditional Formatting
+- Data Cleaning & Automation
+
+## 📈 Data Analysis
+
+- Sales & Profit Analysis
+- KPI Tracking
+- Trend Analysis
+- Performance Monitoring
+
+## 💻 Technical Skills
+
+- Basic SQL
+- Power Query
+- Data Visualization
+
+# 🧰 Tools & Technologies
+
+`Excel` `Power BI` `SQL` `Power Query` `Dashboard Design` `MIS Reporting`
+
+# 🎯 Career Objective
+
+Seeking opportunities as an **MIS Executive | Data Analyst | Reporting Analyst** where I can apply my analytical skills and dashboard development experience to support business growth through data-driven insights.
+
+# 🌏 Open To
+
+🇮🇳 India | 🌐 Remote Opportunities
+
+# 📫 Contact Me
+
+<table>
+<tr>
+<td>👤</td>
+<td><b>Trupti Sarangkar</b></td>
+</tr>
+
+<tr>
+<td>📧</td>
+<td>
+<a href="mailto:truptisarangkar3783@gmail.com">
+truptisarangkar3783@gmail.com
+</a>
+</td>
+</tr>
+
+<tr>
+<td>💼</td>
+<td>
+<a href="https://www.linkedin.com/in/trupti-sarangkar-a5315436a/">
+LinkedIn
+</a>
+</td>
+</tr>
+
+<tr>
+<td>🐙</td>
+<td>
+<a href="https://github.com/truptisarangkar">
+GitHub
+</a>
+</td>
+</tr>
+</table>
+
+⭐ If you find my work useful, feel free to connect on LinkedIn!
